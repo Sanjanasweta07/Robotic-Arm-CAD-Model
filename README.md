@@ -3,6 +3,9 @@
 ## Project Overview
 This project focuses on 3D modelling and assembly of a robotic arm using SolidWorks.
 
+## Project Preview
+![Robotic Arm Assembly](Robotic_Arm.jpg)
+
 ## Software Used
 - SolidWorks
 
