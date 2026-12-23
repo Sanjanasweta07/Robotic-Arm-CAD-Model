@@ -28,3 +28,27 @@ Through this project, I gained practical experience in SolidWorks and developed 
 - Explore robotic arm movement.
 - Perform motion studies.
 - Improve the gripper mechanism.
+
+## Gripper Assembly – SolidWorks CAD Project
+
+### Project Overview
+Designed a mechanical gripper assembly using SolidWorks.
+
+### Software Used
+- SOLIDWORKS 2021
+
+### Project Files
+- Gripper_Assembly_Project.zip – Complete SolidWorks assembly and component files.
+- Gripper_Assembly.jpg – Final assembled gripper preview.
+
+### Key Features
+- Mechanical gripper mechanism
+- Gear-based motion arrangement
+- Multiple interconnected components
+- Assembly using mates in SolidWorks
+
+### Learning Outcomes
+- 3D CAD modelling
+- Assembly design
+- Applying mechanical mates
+- Understanding mechanical linkages
