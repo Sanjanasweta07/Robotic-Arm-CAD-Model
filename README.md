@@ -52,3 +52,6 @@ Designed a mechanical gripper assembly using SolidWorks.
 - Assembly design
 - Applying mechanical mates
 - Understanding mechanical linkages
+- ## Gripper Assembly Preview
+
+![Gripper Assembly](Gripper_Assembly.jpg)
