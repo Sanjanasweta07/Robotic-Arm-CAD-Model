@@ -29,7 +29,7 @@ Through this project, I gained practical experience in SolidWorks and developed 
 - Perform motion studies.
 - Improve the gripper mechanism.
 
-## Gripper Assembly – SolidWorks CAD Project
+## Gripper Assembly 
 
 ### Project Overview
 Designed a mechanical gripper assembly using SolidWorks.
